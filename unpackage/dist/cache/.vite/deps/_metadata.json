@@ -1,0 +1,15 @@
+{
+  "hash": "b1f31227",
+  "configHash": "67f1d9c7",
+  "lockfileHash": "0e3a637b",
+  "browserHash": "6942d32f",
+  "optimized": {
+    "mockjs": {
+      "src": "../../../../../node_modules/mockjs/dist/mock.js",
+      "file": "mockjs.js",
+      "fileHash": "450909bf",
+      "needsInterop": true
+    }
+  },
+  "chunks": {}
+}

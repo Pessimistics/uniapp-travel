@@ -1,0 +1,1 @@
+<view class="list-item"><up-lazy-load wx:if="{{a}}" u-i="547e9288-0" bind:__l="__l" u-p="{{a}}"></up-lazy-load><view class="item-title">{{b}}</view><view class="item-date">{{c}}</view><view wx:if="{{d}}" class="tags"><view wx:if="{{e}}" class="tag1">{{f}}</view><view wx:if="{{g}}" class="tag2">{{h}}</view></view><view wx:if="{{i}}" class="dot">{{j}}</view></view>

@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "",
+  "usingComponents": {
+    "up-search": "../../node-modules/uview-plus/components/u-search/u-search",
+    "up-swiper": "../../node-modules/uview-plus/components/u-swiper/u-swiper",
+    "up-notice-bar": "../../node-modules/uview-plus/components/u-notice-bar/u-notice-bar",
+    "up-waterfall": "../../node-modules/uview-plus/components/u-waterfall/u-waterfall",
+    "up-icon": "../../node-modules/uview-plus/components/u-icon/u-icon",
+    "water-item": "./WaterItem"
+  }
+}
